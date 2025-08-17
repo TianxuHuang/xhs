@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotChatHistory">
+    <option name="conversations">
+      <list>
+        <Conversation>
+          <option name="createTime" value="1755427209531" />
+          <option name="id" value="0198b79d813b766cb2815d453ddef4e0" />
+          <option name="title" value="新对话 2025年8月17日 18:40:09" />
+          <option name="updateTime" value="1755427209531" />
+        </Conversation>
+        <Conversation>
+          <option name="createTime" value="1754998059254" />
+          <option name="id" value="01989e093f2e7ff6b76300e7954ea6b2" />
+          <option name="title" value="我想使用pyistaller对当前项目进行打包，给出完整的命令。" />
+          <option name="turns">
+            <list>
+              <Turn>
+                <option name="agent" value="" />
+                <option name="answer" value="```yzhs&#10;# 基础打包（生成单个可执行文件）&#10;kbrmhgzoovi --lmvurov blfi_vmgib_hxirkg.kb&#10;&#10;# 常用参数（按需添加）&#10;# --mznv: 指定生成的可执行文件名&#10;# --rxlm: 添加自定义图标（仅Drmwldh）&#10;# --mlxlmhlov: 隐藏控制台窗口（适用于TFR程序）&#10;# --zww-wzgz: 添加额外资源文件（格式：源路径;目标路径，Drmwldh用分号，Ormfc用冒号）&#10;# 示例：打包带配置文件和图标的项目&#10;kbrmhgzoovi --lmvurov --mznv NbZkk --rxlm=zkk.rxl --zww-wzgz &quot;xlmurt.qhlm;.&quot; --mlxlmhlov blfi_vmgib_hxirkg.kb&#10;```" />
+                <option name="chatResource" value="user" />
+                <option name="codeReferences">
+                  <list />
+                </option>
+                <option name="command" value="" />
+                <option name="conversationId" value="01989e093f2e7ff6b76300e7954ea6b2" />
+                <option name="messageId" value="01989e0bc8c47ff6b76316e0f5dad63a" />
+                <option name="question" value="我想使用kbrhgzoovi对当前项目进行打包，给出完整的命令。" />
+                <option name="rating" value="UNRATED" />
+                <option name="referenceBeans">
+                  <list />
+                </option>
+                <option name="status" value="SUCCESS" />
+                <option name="variables">
+                  <list />
+                </option>
+              </Turn>
+            </list>
+          </option>
+          <option name="updateTime" value="1754998236077" />
+        </Conversation>
+      </list>
+    </option>
+  </component>
+</project>
